@@ -1,8 +1,8 @@
 class Treetender < Formula
   desc "Resource accounting and lifecycle coordination for Git workspaces"
   homepage "https://github.com/MortenHusted/treetender"
-  url "https://github.com/MortenHusted/treetender/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "3eeb561ce4122ae6e8cc84aef323f969d829c1dac9e64f6761530b4e995bfdba"
+  url "https://github.com/MortenHusted/treetender/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "8db609c4319419beabd1b4b59829d7c3441ecb3084dbdff8c3a0204412e8579e"
   license "MIT"
   head "https://github.com/MortenHusted/treetender.git", branch: "main"
 
@@ -19,6 +19,8 @@ class Treetender < Formula
     schema = shell_output("#{bin}/treetender --json agent schema")
     assert_match "treetender-cli/v1", schema
     assert_match "unregister", schema
+    assert_match "reconcile", schema
+    assert_match "shim status", schema
     system "git", "init", "--initial-branch=main", "workspace"
     system bin/"treetender", "--repo", testpath/"workspace", "init"
     assert_path_exists testpath/"workspace/treetender.toml"
