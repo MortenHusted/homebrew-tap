@@ -1,8 +1,8 @@
 class Stele < Formula
   desc "Deterministic code facts and executable specifications"
   homepage "https://github.com/MortenHusted/stele"
-  url "https://github.com/MortenHusted/stele/releases/download/v0.8.0/stele-0.8.0-aarch64-apple-darwin.tar.gz"
-  sha256 "33daef5a171f70c348b57b5ab1e91a72192ec88cbcdc58917b0d3a3cdb12f9ee"
+  url "https://github.com/MortenHusted/stele/releases/download/v0.9.0/stele-0.9.0-aarch64-apple-darwin.tar.gz"
+  sha256 "3c155b6a75608175bca972252654756d204170344398dc0c14f8fa8589bf5c9d"
   license :cannot_represent
 
   depends_on arch: :arm64
@@ -10,8 +10,8 @@ class Stele < Formula
   depends_on :macos
 
   resource "ruby-tool-bundle" do
-    url "https://github.com/MortenHusted/stele/archive/refs/tags/v0.8.0.tar.gz"
-    sha256 "c125edcb11da03edbe2fcbf7b75e49be784520e7ba79a3b5d527640729965afe"
+    url "https://github.com/MortenHusted/stele/archive/refs/tags/v0.9.0.tar.gz"
+    sha256 "473274fd679cd53341def893f0531f15ec9e90c428babea0e58eac4b68b1b016"
   end
 
   def install
