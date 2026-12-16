@@ -1,8 +1,8 @@
 class Treetender < Formula
   desc "Resource accounting and lifecycle coordination for Git workspaces"
   homepage "https://github.com/MortenHusted/treetender"
-  url "https://github.com/MortenHusted/treetender/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "a7b4548f3bee7662a62582347397266f574f589d2193bd8363cb86dc1f014417"
+  url "https://github.com/MortenHusted/treetender/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "530ef727984d6e3841a8159c54cd88c55473f8a6a453fa38ad76564d6177ac47"
   license "MIT"
   head "https://github.com/MortenHusted/treetender.git", branch: "main"
 
